@@ -93,12 +93,12 @@ def dist_rows(lang):
 
 
 def map_html(lang):
-    lat, lon = float(CONFIG["LAT"]), float(CONFIG["LON"])
-    bbox = f"{lon-0.005:.4f}%2C{lat-0.003:.4f}%2C{lon+0.005:.4f}%2C{lat+0.003:.4f}"
+    lat, lon = CONFIG["LAT"], CONFIG["LON"]
     s = S[lang]
-    return (f'<div class="map"><iframe title="{s["map_title"]}" loading="lazy" referrerpolicy="no-referrer" '
-            f'src="https://www.openstreetmap.org/export/embed.html?bbox={bbox}&amp;layer=mapnik&amp;marker={lat}%2C{lon}"></iframe></div>'
-            f'<p class="map-links"><a href="https://www.openstreetmap.org/?mlat={lat}&amp;mlon={lon}#map=17/{lat}/{lon}" rel="noopener">{s["map_big"]}</a>'
+    hl = "fr" if lang == "fr" else "en"
+    return (f'<div class="map"><iframe title="{s["map_title"]}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen '
+            f'src="https://www.google.com/maps?q={lat},{lon}&amp;z=16&amp;hl={hl}&amp;output=embed"></iframe></div>'
+            f'<p class="map-links"><a href="https://www.google.com/maps/search/?api=1&amp;query={lat},{lon}" rel="noopener" data-track="Carte">{s["map_big"]}</a>'
             f'<a href="https://www.google.com/maps/dir/?api=1&amp;destination={lat},{lon}" rel="noopener" data-track="Itineraire">{s["map_route"]}</a></p>')
 
 
