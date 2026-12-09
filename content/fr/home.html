@@ -1,0 +1,224 @@
+<!-- LOGEMENT -->
+<section class="sec" id="logement" aria-labelledby="h-logement">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-logement">Un appartement calme, pensé pour des séjours de 2 nuits à 3 mois</h2>
+      <p>Un salon lumineux, une vraie cuisine et une chambre au calme. Tout est prêt à l'arrivée, du linge de lit au café.</p>
+    </div>
+    <div class="bento">
+      <figure class="card ph b-main">{{PIC:chambre-poutres|Chambre avec grand lit, poutres apparentes et murs en pierre|(min-width:1080px) 58vw, 100vw}}</figure>
+      <div class="card b-text">
+        <h3>Louer {{VILLE_A}} comme chez soi</h3>
+        <p>Au {{ETAGE}} d'un immeuble de caractère, l'appartement donne sur une cour calme. Vous êtes à {{TRAJET_COURT}} du métro et des commerces du quartier {{QUARTIER}}.</p>
+        <a class="btn btn-ghost" href="#contact" data-track="Demande-dates" style="align-self:flex-start">Demander les disponibilités</a>
+      </div>
+      <div class="card b-stats">
+        <div class="stat"><strong>{{SURFACE}}</strong><span>m² habitables</span></div>
+        <div class="stat"><strong>{{COUCHAGES}}</strong><span>couchages</span></div>
+        <div class="stat"><strong>1</strong><span>chambre</span></div>
+        <div class="stat"><strong>{{ETAGE_NUM}}</strong><span>étage, avec ascenseur</span></div>
+      </div>
+    </div>
+    <ul class="eq" aria-label="Équipements">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg>Wifi fibre</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16M6 11V5h12v6M5 11v8h14v-8M9 15h6"/></svg>Cuisine équipée</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V8m0 6h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6"/></svg>Linge fourni</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/></svg>Lave-linge</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Télévision</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M6 18v-6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6M9 10V6h6v4"/></svg>Bureau dans la chambre</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M7 8V5h10v3M7 18v2M17 18v2"/></svg>Chauffage et climatisation</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v9H5z"/></svg>Arrivée autonome</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section class="sec sec-tight" id="tarifs" aria-labelledby="h-tarifs">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-tarifs">Le tarif baisse avec la durée du séjour</h2>
+      <p>Le prix affiché est celui que vous payez : linge, wifi, eau et électricité sont compris.</p>
+    </div>
+    <div class="prices">
+      <div class="price"><h3>De 2 à 6 nuits</h3><p class="amt">{{PRIX}} €<small>la nuit</small></p><p>Week-end, déplacement ou courte visite.</p></div>
+      <div class="price hl"><h3>De 7 à 27 nuits</h3><p class="amt">{{PRIX_SEMAINE}} €<small>la nuit</small></p><p>Mission professionnelle, stage ou longs séjours.</p></div>
+      <div class="price"><h3>À partir de 28 nuits</h3><p class="amt">{{PRIX_MOIS}} €<small>par mois</small></p><p>Charges comprises, avec ménage intermédiaire.</p></div>
+    </div>
+    <ul class="fees">
+      <li><b>Ménage de fin de séjour</b><span>{{MENAGE}} € (séjours de moins de 7 nuits)</span></li>
+      <li><b>Caution</b><span>{{CAUTION}} €, restituée au départ</span></li>
+      <li><b>Taxe de séjour</b><span>en plus, selon le barème de la commune</span></li>
+      <li><b>Acompte à la réservation</b><span>{{ACOMPTE}} % du séjour</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- DIRECT -->
+<section class="sec dark" id="direct" aria-labelledby="h-direct">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-direct">Réserver en direct, c'est parler au propriétaire</h2>
+      <p>Pas de messagerie de plateforme, pas de frais ajoutés. Vous demandez, il répond, vous confirmez.</p>
+    </div>
+    <table class="compare">
+      <caption>Comparaison entre la réservation en direct, les plateformes et les agences</caption>
+      <thead><tr><th scope="col"><span class="sr">Critère</span></th><th scope="col" class="us">En direct</th><th scope="col">Plateformes</th><th scope="col">Agence</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Frais pour le voyageur</th>
+          <td class="us" data-l="En direct"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Aucun frais de service</span></td>
+          <td data-l="Plateformes">Frais de service ou commission, souvent répercutés dans le prix</td>
+          <td data-l="Agence">Honoraires d'agence</td></tr>
+        <tr><th scope="row">Contact</th>
+          <td class="us" data-l="En direct"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Le propriétaire, par téléphone ou message</span></td>
+          <td data-l="Plateformes">Messagerie de la plateforme</td>
+          <td data-l="Agence">Un conseiller, aux heures d'ouverture</td></tr>
+        <tr><th scope="row">Dates et horaires</th>
+          <td class="us" data-l="En direct"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Arrivée et départ à convenir ensemble</span></td>
+          <td data-l="Plateformes">Selon les règles de l'annonce</td>
+          <td data-l="Agence">Selon le contrat</td></tr>
+        <tr><th scope="row">Séjour de plus d'un mois</th>
+          <td class="us" data-l="En direct"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tarif mensuel affiché, contrat adapté</span></td>
+          <td data-l="Plateformes">Remises prévues par l'annonce</td>
+          <td data-l="Agence">Bail mobilité ou meublé, avec dossier</td></tr>
+        <tr><th scope="row">Facture pour un séjour pro</th>
+          <td class="us" data-l="En direct"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Facture nominative sur demande</span></td>
+          <td data-l="Plateformes">Reçu de la plateforme</td>
+          <td data-l="Agence">Facture ou quittance</td></tr>
+      </tbody>
+    </table>
+    <div class="dark-cta">
+      <p>Le paiement se fait après confirmation par le propriétaire. La caution est restituée à la fin du séjour.</p>
+      <a class="btn btn-accent" href="#contact" data-track="Demande-devis">Demander un devis</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="sec" id="galerie" aria-labelledby="h-galerie">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-galerie">Les pièces, telles qu'elles sont</h2>
+      <p>Salon, chambre, cuisine et salle de bain : voici ce que vous trouvez en arrivant.</p>
+    </div>
+    <div class="gal">
+      <figure class="g1">{{PIC:salon-canape|Coin salon avec canapé sombre, tapis et lampe|(min-width:1080px) 58vw, 100vw}}<figcaption>Salon</figcaption></figure>
+      <figure class="g2">{{PIC:chambre-double|Chambre avec lit double et rangements en bois|(min-width:1080px) 40vw, 100vw}}<figcaption>Chambre</figcaption></figure>
+      <figure class="g3">{{PIC:cuisine|Cuisine ouverte équipée avec grande table|(min-width:1080px) 32vw, 50vw}}<figcaption>Cuisine</figcaption></figure>
+      <figure class="g4">{{PIC:salle-de-bain|Salle de bain avec lavabo sur colonne et sèche-serviettes|(min-width:1080px) 32vw, 50vw}}<figcaption>Salle de bain</figcaption></figure>
+      <figure class="g5">{{PIC:espace-detente|Espace détente avec bibliothèque et fauteuils|(min-width:1080px) 32vw, 50vw}}<figcaption>Coin lecture</figcaption></figure>
+      <figure class="g6">{{PIC:chambre-bureau|Bureau en bois près de la fenêtre dans la chambre|(min-width:1080px) 40vw, 100vw}}<figcaption>Bureau</figcaption></figure>
+      <figure class="g7">{{PIC:coin-repas|Coin repas avec table dressée, fauteuil rouge et pierre apparente|(min-width:1080px) 58vw, 100vw}}<figcaption>Repas</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- HÔTE -->
+<section class="sec sec-tight" id="hote" aria-labelledby="h-hote">
+  <div class="wrap">
+    <div class="host">
+      <div class="avatar" aria-hidden="true">{{HOTE_INITIALE}}</div>
+      <div>
+        <h2 id="h-hote">Votre hôte, {{HOTE}}</h2>
+        <p>J'habite à dix minutes de l'appartement et je m'occupe moi-même de chaque séjour : les échanges avant l'arrivée, l'accueil, le ménage et les petits imprévus.</p>
+        <p>Vous avez un horaire de train compliqué, un besoin particulier ou une question sur le quartier ? Écrivez-moi ou appelez-moi, je réponds personnellement.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Réponse le jour même à toute demande</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Arrivée accompagnée ou autonome, au choix</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Un guide de mes adresses du quartier à l'arrivée</li>
+        </ul>
+        <a class="btn btn-ghost" href="tel:{{TEL_INTL}}" data-track="Appel-hote">Appeler {{HOTE}} au {{TEL}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="sec sec-tight" id="avis" aria-labelledby="h-avis">
+  <div class="wrap">
+    <div class="rev-head">
+      <h2 id="h-avis">Ce que disent les voyageurs</h2>
+      <div class="rev-tools">
+        <span class="rev-note">Avis d'exemple, fictifs</span>
+        <button class="rev-pause" type="button" aria-pressed="false" data-pause="Mettre en pause" data-play="Reprendre le défilement">Mettre en pause</button>
+      </div>
+    </div>
+  </div>
+  <div class="reviews" role="region" aria-label="Avis des voyageurs, défilement automatique">
+    <div class="rev-track">{{REVIEWS_HTML}}</div>
+  </div>
+</section>
+
+<!-- SÉJOURS -->
+<section class="sec sec-tight" id="sejours" aria-labelledby="h-sejours">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-sejours">Pour quel type de séjour ?</h2>
+      <p>L'appartement accueille aussi bien un voyage de quelques jours qu'une mission de plusieurs semaines.</p>
+    </div>
+    <div class="stays">
+      <a class="stay" href="{{L:pro}}"><div class="ph">{{PIC:chambre-bureau|Bureau et lit dans la chambre|(min-width:1080px) 33vw, 100vw}}</div><div class="t"><h3>Séjour professionnel</h3><p>Wifi fibre, bureau, facture nominative et arrivée tardive possible.</p><span class="go">Voir le séjour pro</span></div></a>
+      <a class="stay" href="{{L:longue}}"><div class="ph">{{PIC:cuisine|Cuisine équipée pour un long séjour|(min-width:1080px) 33vw, 100vw}}</div><div class="t"><h3>Un mois et plus</h3><p>Tarif mensuel, charges comprises et ménage intermédiaire.</p><span class="go">Voir la location longue durée</span></div></a>
+      <a class="stay" href="{{L:guide}}"><div class="ph">{{PIC:village-crepuscule|Vue du quartier au coucher du soleil|(min-width:1080px) 33vw, 100vw}}</div><div class="t"><h3>Guide de {{VILLE}}</h3><p>Que faire, où manger, comment se déplacer : le guide de votre hôte.</p><span class="go">Lire le guide</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUARTIER -->
+<section class="sec sec-tight" id="quartier" aria-labelledby="h-quartier">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-quartier">Le quartier {{QUARTIER}}, {{VILLE_DE}}</h2>
+      <p>{{QUARTIER_TEXTE}}</p>
+    </div>
+    <div class="area">
+      <div class="area-img">{{PIC:village-eglise|Clocher et toits en tuiles du quartier vus depuis un espace vert|(min-width:1080px) 50vw, 100vw}}</div>
+      <div>
+        <h3>Tout se fait à pied ou en transports</h3>
+        <p>Pour une visite, un déplacement professionnel ou un séjour plus long : voici ce qui se trouve autour de l'appartement. Distances indicatives.</p>
+        <ul class="dist">{{DIST_HTML}}</ul>
+        <p style="margin-top:20px"><a href="{{L:quartier}}">Découvrir le quartier en détail</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sec-tight" id="questions" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-faq">Questions fréquentes sur la location {{VILLE_A}}</h2>
+      <p>Une autre question ? Le propriétaire répond par téléphone ou par message.</p>
+    </div>
+    <div class="faq">{{FAQ_HTML}}</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec sec-tight" id="contact" aria-labelledby="h-contact">
+  <div class="wrap contact">
+    <div>
+      <h2 id="h-contact">Demandez vos dates</h2>
+      <p class="lead">Réponse du propriétaire sous 24 heures, avec le tarif exact pour votre séjour.</p>
+      <address class="nap">
+        <strong>{{NOM}}</strong>
+        <span>{{RUE}}, {{CP}} {{VILLE}}</span>
+        <a href="tel:{{TEL_INTL}}" data-track="Appel">{{TEL}}</a>
+        <a href="mailto:{{EMAIL}}" data-track="Email">{{EMAIL}}</a>
+      </address>
+      {{MAP_HTML}}
+    </div>
+    <form class="form" id="contact-form" novalidate data-err="Renseignez ce champ pour continuer :" data-ok="Demande prête à être envoyée. Dans la version finale, le propriétaire la reçoit par email.">
+      <div class="field"><label for="f-in">Arrivée</label><input id="f-in" name="arrivee" type="date" required></div>
+      <div class="field"><label for="f-out">Départ</label><input id="f-out" name="depart" type="date" required></div>
+      <div class="field"><label for="f-n">Voyageurs</label><select id="f-n" name="voyageurs"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+      <div class="field"><label for="f-motif">Motif du séjour</label><select id="f-motif" name="motif"><option>Loisirs</option><option>Professionnel</option><option>Séjour de plusieurs semaines</option></select></div>
+      <div class="field full"><label for="f-nom">Nom</label><input id="f-nom" name="nom" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-mail">Email</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="message"></textarea></div>
+      <button class="btn btn-accent" type="submit">Envoyer ma demande</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <p class="note">Aucun paiement à cette étape. Vos informations servent uniquement à répondre à votre demande. <a href="{{L:mentions}}">Mentions légales</a>.</p>
+    </form>
+  </div>
+</section>
